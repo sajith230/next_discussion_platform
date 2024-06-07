@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "run": "npm run dev",
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "run": "node init && npm run dev",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "docker:compose": "docker-compose -f docker/docker-compose.yml up --build"
   },
